@@ -1,4 +1,4 @@
-# Last updated: 12/22/2026, 3:20:14 AM
+# Last updated: 12/22/2026, 3:20:35 AM
 1class Solution:
 2    def twoSum(self, nums: list[int], target: int) -> list[int]:
 3        prevMap = {} # val : index 
